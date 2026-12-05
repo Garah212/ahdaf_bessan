@@ -1,0 +1,470 @@
+{
+  "@@locale": "en",
+  "appName": "أهداف بيسان",
+  "@appName": {
+    "description": "Application name (shown in Arabic in every language)."
+  },
+  "navHome": "Home",
+  "navGoals": "Goals",
+  "navAchievements": "Achievements",
+  "navSettings": "Settings",
+  "welcomeTitle": "Welcome back",
+  "welcomeSubtitle": "Let's make progress on your goals today.",
+  "statTotalGoals": "Total Goals",
+  "statCompletedGoals": "Completed Goals",
+  "statInProgress": "In Progress",
+  "statOverdue": "Overdue Goals",
+  "overallProgress": "Overall Progress",
+  "overallProgressSummary": "{completed} of {total} goals completed",
+  "@overallProgressSummary": {
+    "placeholders": {
+      "completed": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "dashboardCurrentGoals": "Current Goals",
+  "viewAll": "View all",
+  "upcomingDeadlines": "Upcoming Deadlines",
+  "noUpcomingDeadlines": "No upcoming deadlines",
+  "addGoal": "Add Goal",
+  "percentValue": "{value}",
+  "@percentValue": {
+    "placeholders": {
+      "value": {
+        "type": "double",
+        "format": "percentPattern"
+      }
+    }
+  },
+  "goalsTitle": "My Goals",
+  "goalsSubtitle": "Track, filter and organize everything you're working towards.",
+  "searchGoalsHint": "Search goals",
+  "filterAll": "All",
+  "filterCategory": "Category",
+  "filterStatus": "Status",
+  "sortBy": "Sort",
+  "sortDeadline": "Nearest deadline",
+  "sortPriority": "Priority",
+  "goalsCount": "{count, plural, =0{No goals} =1{1 goal} other{{count} goals}}",
+  "@goalsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "emptyGoalsTitle": "No goals found",
+  "emptyGoalsMessage": "Try a different search or clear the filters.",
+  "clearFilters": "Clear filters",
+  "categoryHealth": "Health",
+  "categoryFinance": "Finance",
+  "categoryCareer": "Career",
+  "statusInProgress": "In Progress",
+  "statusCompleted": "Completed",
+  "statusOverdue": "Overdue",
+  "priorityHigh": "High",
+  "priorityMedium": "Medium",
+  "priorityLow": "Low",
+  "goalDue": "Due {date}",
+  "@goalDue": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "MMMd"
+      }
+    }
+  },
+  "goalCompletedOn": "Completed on {date}",
+  "@goalCompletedOn": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      }
+    }
+  },
+  "deadlineDaysLeft": "{days, plural, =0{Due today} =1{1 day left} other{{days} days left}}",
+  "@deadlineDaysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "deadlineOverdueDays": "{days, plural, =1{Overdue by 1 day} other{Overdue by {days} days}}",
+  "@deadlineOverdueDays": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "achievementsTitle": "Achievements",
+  "achievementsSubtitle": "Everything you've completed, all in one place.",
+  "achievementsCompletedCount": "{count, plural, =0{No goals completed} =1{1 goal completed} other{{count} goals completed}}",
+  "@achievementsCompletedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "emptyAchievementsTitle": "No achievements yet",
+  "emptyAchievementsMessage": "Completed goals will appear here.",
+  "reviewTitle": "Review",
+  "reviewPlaceholder": "Your progress reviews will appear here.",
+  "settingsTitle": "Settings",
+  "settingsSubtitle": "Make Ahdafi feel right for you.",
+  "settingsAppearance": "Appearance",
+  "settingsLanguage": "Language",
+  "settingsOther": "Other",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System default",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "settingsNotifications": "Notifications",
+  "settingsNotificationsSubtitle": "Reminders for your goals",
+  "settingsAbout": "About Ahdafi",
+  "settingsVersion": "Version",
+  "aboutDescription": "Ahdafi helps you set personal goals and follow your progress. Your data stays on your device.",
+  "close": "Close",
+  "categoryEducation": "Education",
+  "categoryPersonalDevelopment": "Personal Development",
+  "categoryRelationships": "Relationships",
+  "categoryTravel": "Travel",
+  "categoryOther": "Other",
+  "statusNotStarted": "Not Started",
+  "statusPaused": "Paused",
+  "statusCancelled": "Cancelled",
+  "priorityTag": "{priority} priority",
+  "@priorityTag": {
+    "placeholders": {
+      "priority": {
+        "type": "String"
+      }
+    }
+  },
+  "sortNewest": "Recently added",
+  "countValue": "{value}",
+  "@countValue": {
+    "placeholders": {
+      "value": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "editGoal": "Edit Goal",
+  "fieldTitle": "Title",
+  "fieldTitleHint": "What do you want to achieve?",
+  "fieldDescription": "Description (optional)",
+  "fieldCategory": "Category",
+  "fieldPriority": "Priority",
+  "fieldStatus": "Status",
+  "fieldStartDate": "Start date",
+  "fieldDeadline": "Deadline",
+  "selectDate": "Select date",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "dateValue": "{date}",
+  "@dateValue": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      }
+    }
+  },
+  "errorTitleRequired": "Please enter a title",
+  "errorTitleTooLong": "The title cannot be longer than {max} characters",
+  "@errorTitleTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "errorDescriptionTooLong": "The description cannot be longer than {max} characters",
+  "@errorDescriptionTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "errorDeadlineRequired": "Please choose a deadline",
+  "errorDeadlineBeforeStart": "The deadline cannot be before the start date",
+  "goalSaved": "Goal saved",
+  "goalDeleted": "Goal deleted",
+  "saveFailed": "Could not save the goal. Please try again.",
+  "deleteFailed": "Could not delete the goal. Please try again.",
+  "loadFailed": "Could not load your goals",
+  "retry": "Try again",
+  "deleteGoalTitle": "Delete this goal?",
+  "deleteGoalMessage": "\"{title}\" and all of its tasks will be permanently deleted. This action cannot be undone.",
+  "@deleteGoalMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyAllGoalsTitle": "No goals yet",
+  "emptyAllGoalsMessage": "Create your first goal and start tracking it.",
+  "noCurrentGoals": "No active goals yet. Tap Add Goal to create one.",
+  "detailsTitle": "Goal Details",
+  "noDescription": "No description",
+  "detailCreated": "Created",
+  "detailUpdated": "Last updated",
+  "tasksTitle": "Tasks",
+  "addTask": "Add Task",
+  "editTask": "Edit Task",
+  "taskDetailsTitle": "Task Details",
+  "progressTitle": "Progress",
+  "tasksProgressSummary": "{completed} of {total} tasks completed",
+  "@tasksProgressSummary": {
+    "placeholders": {
+      "completed": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "total": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "noTasksYet": "No tasks yet",
+  "emptyTasksTitle": "No tasks for this goal yet",
+  "emptyTasksMessage": "Break your goal into tasks to track your progress.",
+  "fieldGoal": "Goal",
+  "fieldDueDate": "Due date",
+  "fieldDueDateOptional": "Due date (optional)",
+  "clearDate": "Clear date",
+  "markAs": "Mark as {status}",
+  "@markAs": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "taskSaved": "Task saved",
+  "taskDeleted": "Task deleted",
+  "taskSaveFailed": "Could not save the task. Please try again.",
+  "taskUpdateFailed": "Could not update the task. Please try again.",
+  "taskDeleteFailed": "Could not delete the task. Please try again.",
+  "deleteTaskTitle": "Delete this task?",
+  "deleteTaskMessage": "\"{title}\" will be permanently deleted. This action cannot be undone.",
+  "@deleteTaskMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "errorDueDateBeforeGoalStart": "The due date cannot be before the goal's start date",
+  "notifChannelName": "Reminders",
+  "notifChannelDescription": "Reminders for task due dates and goal deadlines",
+  "notifTaskTomorrowTitle": "Task due tomorrow",
+  "notifTaskTomorrowBody": "\"{title}\" is due tomorrow.",
+  "@notifTaskTomorrowBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTaskTodayTitle": "Task due today",
+  "notifTaskTodayBody": "\"{title}\" is due today.",
+  "@notifTaskTodayBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifGoalTomorrowTitle": "Goal deadline tomorrow",
+  "notifGoalTomorrowBody": "The deadline for \"{title}\" is tomorrow.",
+  "@notifGoalTomorrowBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifGoalTodayTitle": "Goal deadline today",
+  "notifGoalTodayBody": "The deadline for \"{title}\" is today.",
+  "@notifGoalTodayBody": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderToggle": "Remind me",
+  "reminderNeedsDate": "Add a due date to turn on reminders",
+  "reminderDayBefore": "1 day before",
+  "reminderOnDueDate": "On the due date",
+  "reminderOnDeadline": "On the deadline",
+  "reminderTime": "Reminder time",
+  "reminderTimeDefault": "default",
+  "reminderUseDefaultTime": "Use the default time",
+  "reminderPastNotice": "A reminder whose time has already passed will not be scheduled.",
+  "reminderSkippedPast": "Some reminders were not scheduled because their time has already passed.",
+  "notificationsOffNotice": "Notifications are turned off, so reminders will not appear. You can change this in Settings.",
+  "settingsReminders": "Reminders",
+  "notifPermissionGranted": "Notifications are allowed",
+  "notifPermissionDenied": "Notifications are blocked",
+  "notifPermissionDeniedHelp": "Allow notifications for Ahdafi to receive reminders. If the request does not appear, turn them on in your phone's system settings.",
+  "notifPermissionUnknown": "Checking notification permission…",
+  "notifPermissionUnsupported": "Reminders are only available on Android for now.",
+  "notifAllow": "Allow notifications",
+  "notifMasterTitle": "Enable notifications",
+  "notifMasterSubtitle": "Turn all reminders on or off",
+  "notifTasksTitle": "Task reminders",
+  "notifTasksSubtitle": "Before and on task due dates",
+  "notifGoalsTitle": "Goal reminders",
+  "notifGoalsSubtitle": "Before and on goal deadlines",
+  "notifTimeSubtitle": "Used for reminders that do not have their own time",
+  "notifHowTitle": "How reminders work",
+  "notifHowBody": "Reminders are scheduled on your device only. They work offline and nothing is sent to any server. Android asks for your permission before an app can show notifications. A reminder whose time has already passed is not scheduled, and completed tasks or finished goals do not remind you.",
+  "notifSummaryOn": "On",
+  "notifSummaryOff": "Off",
+  "reminderNeedsDeadline": "Choose a deadline to turn on reminders",
+  "navInsights": "Insights",
+  "insightsTitle": "Insights",
+  "insightsSubtitle": "Understand your progress with real numbers from your goals and tasks.",
+  "insightsEmptyTitle": "Nothing to analyze yet",
+  "insightsEmptyMessage": "Add goals and tasks, and your insights will appear here.",
+  "insightsGoalOverview": "Goal overview",
+  "insightsTaskOverview": "Task overview",
+  "statActiveGoals": "Active goals",
+  "statTotalTasks": "Total tasks",
+  "statCompletedTasks": "Completed tasks",
+  "statPendingTasks": "Pending tasks",
+  "statTaskCompletionRate": "Completion rate",
+  "insightsPeriodTitle": "Task completion activity",
+  "periodDaily": "Daily",
+  "periodWeekly": "Weekly",
+  "periodMonthly": "Monthly",
+  "periodWindowDaily": "Last 7 days",
+  "periodWindowWeekly": "Last 8 weeks",
+  "periodWindowMonthly": "Last 6 months",
+  "insightsDateRange": "{start} – {end}",
+  "@insightsDateRange": {
+    "placeholders": {
+      "start": {
+        "type": "DateTime",
+        "format": "MMMd"
+      },
+      "end": {
+        "type": "DateTime",
+        "format": "MMMd"
+      }
+    }
+  },
+  "periodTotalCompleted": "{count, plural, =0{No tasks completed} =1{1 task completed} other{{count} tasks completed}}",
+  "@periodTotalCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "periodTrendUp": "{count} more than the previous period",
+  "@periodTrendUp": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "periodTrendDown": "{count} fewer than the previous period",
+  "@periodTrendDown": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "periodTrendSame": "Same as the previous period",
+  "periodNoActivity": "No completed tasks in this period",
+  "undatedCompletedNote": "{count, plural, =1{1 completed task has no recorded completion date (it was completed before dates were tracked), so it is not shown in this chart.} other{{count} completed tasks have no recorded completion date (they were completed before dates were tracked), so they are not shown in this chart.}}",
+  "@undatedCompletedNote": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "statusDistributionTitle": "Task status",
+  "insightsTasksUnit": "tasks",
+  "goalProgressTitle": "Goal progress",
+  "goalProgressMore": "{count, plural, =1{+1 more goal} other{+{count} more goals}}",
+  "@goalProgressMore": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "categoryChartTitle": "Goals by category",
+  "activityTitle": "Recent activity",
+  "activityHistoryTitle": "Activity history",
+  "activityEmptyTitle": "No activity yet",
+  "activityEmptyMessage": "Changes you make to goals and tasks from now on will appear here.",
+  "activityGoalCreated": "Goal created",
+  "activityGoalCompleted": "Goal completed",
+  "activityGoalStatusChanged": "Goal status changed",
+  "activityGoalDeleted": "Goal deleted",
+  "activityTaskCreated": "Task created",
+  "activityTaskCompleted": "Task completed",
+  "activityTaskStatusChanged": "Task status changed",
+  "activityTaskDeleted": "Task deleted",
+  "activityStatusFromTo": "From {oldStatus} to {newStatus}",
+  "@activityStatusFromTo": {
+    "placeholders": {
+      "oldStatus": {
+        "type": "String"
+      },
+      "newStatus": {
+        "type": "String"
+      }
+    }
+  },
+  "activityWhen": "{date} · {time}",
+  "@activityWhen": {
+    "placeholders": {
+      "date": {
+        "type": "DateTime",
+        "format": "yMMMd"
+      },
+      "time": {
+        "type": "DateTime",
+        "format": "jm"
+      }
+    }
+  },
+  "themeBisan": "Bessan Theme 🌸"
+}
