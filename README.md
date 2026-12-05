@@ -68,7 +68,27 @@ Ahdaf Bessan is a simple and beautiful goal-tracking application designed to hel
 
 ## 📸 Screenshots
 
-_Screenshots of the application will be added here._
+## 📸 Screenshots
+
+### 🏠 Home
+
+![Home Screen](screenshots/home.jpg)
+
+### 🎯 Goals
+
+![Goals Screen](screenshots/goals.jpg)
+
+### 📊 Insights
+
+![Insights Screen](screenshots/insights.jpg)
+
+### ⚙️ Settings — Arabic
+
+![Arabic Settings](screenshots/settings-ar.jpg)
+
+### ⚙️ Settings — English
+
+![English Settings](screenshots/settings-en.jpg)
 
 ---
 
